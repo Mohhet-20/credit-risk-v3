@@ -245,7 +245,7 @@ function DecisionCard({ result }: { result: PredictionResponse }) {
       <CardContent className="space-y-5 pb-5">
         <div className="grid grid-cols-2 gap-3">
           <Stat label="Probability of default" value={`${(pd * 100).toFixed(2)}%`} />
-          <Stat label="Credit score" value={String(result.credit_score)} hint="600 = 50:1 odds, +20 doubles" />
+          <Stat label="Scorecard points" value={String(result.credit_score)} hint="From this PD, not the bureau score: 600 = 50:1 good:bad odds, +20 doubles them" />
         </div>
 
         <div className="space-y-1.5">
