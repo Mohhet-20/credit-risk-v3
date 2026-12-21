@@ -16,7 +16,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PIP_NO_CACHE_DIR=1 \
     MLFLOW_ALLOW_FILE_STORE=true
 
-RUN pip install --no-cache-dir mlflow==3.14.0
+RUN pip install --no-cache-dir mlflow==3.18.0
 
 WORKDIR /mlflow
 
